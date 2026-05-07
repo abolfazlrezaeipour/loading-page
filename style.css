@@ -1,0 +1,65 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    direction: rtl;
+    font-family: 'B nazanin';
+}
+.container{
+    width: 1400px;
+    margin: auto;
+}
+header{
+    position: relative;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100vh;
+    background: url("bg.jpg");
+    background-size: cover;
+
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 10vh;
+
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    align-items: center;
+}
+nav ul li{
+    margin-left: 40px;
+    color: snow;
+}
+nav h4{
+    color: snow;
+    font-size: 30px;
+}
+.message{
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: #222;
+    z-index: 1;
+    transition: all 1.5s ease-in;
+}
+.headerMessage{
+    position: absolute;
+    top: 40%;
+    left: 35%;
+    color: snow;
+    display: flex;
+}
+.headerMessage div{
+    margin: 0 15px;
+}
+.headerMessage div:nth-child(2){
+    color: #ff009d;
+}
